@@ -1,16 +1,86 @@
-# React + Vite
+# Rick and Morty Character Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive character explorer built with React, allowing users to search for Rick and Morty characters, explore their details, view episode lists, and manage their favorite characters.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Character Search:** Search for characters by name using the Rick and Morty API.
+- **Character Details:** View character images, names, status, species, gender, and last known location.
+- **Episode List:** Explore episodes featuring the selected character.
+- **Episode Sorting:** Sort episodes by air-related creation date in ascending or descending order.
+- **Favorites Management:** Add or remove characters from your favorites list.
+- **Persistent Favorites:** Save favorite characters in Local Storage so they remain available after refreshing the page.
+- **Search Results:** Display the number of characters matching the search.
+- **Loading States:** Show loading indicators while fetching data.
+- **Error Notifications:** Display API errors using React Hot Toast.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES6+)
+- Axios
+- React Hooks
+- Custom Hooks
+- Local Storage
+- Rick and Morty API
+- Heroicons
+- React Hot Toast
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd <project-folder>
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## API
+
+This project uses the public [Rick and Morty API](https://rickandmortyapi.com/) to retrieve character and episode information.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── CharacterDetail.jsx
+│   ├── CharacterList.jsx
+│   ├── Loader.jsx
+│   ├── Modal.jsx
+│   └── navbar.jsx
+├── hooks/
+│   ├── useCharacters.js
+│   └── useLocalStorage.js
+├── data/
+│   └── data.js
+├── App.jsx
+└── App.css
+```
+
+## Notes
+
+- Favorite characters are stored in the browser's Local Storage.
+- Character and episode information is fetched from the Rick and Morty API.
+- An internet connection is required to retrieve API data.
+
+## License
+
+This project is for educational and portfolio purposes.
